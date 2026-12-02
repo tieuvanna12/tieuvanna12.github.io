@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Oops Engine Publisher</title>
+<link rel="icon" href="logo120.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a href="./"><img src="logo120.png" alt="Oops Engine logo"></a>
+<div><h1><a href="./">Oops Engine Publisher</a></h1><p>Privacy Policy</p></div></div></header>
+<main class="wrap">
+<p><em>Effective date: 2 December 2026</em></p>
+
+<p>This policy explains how <strong>Oops Engine Publisher</strong> (“the app”), the desktop publishing tool of the Oops Engine YouTube
+channel, accesses, uses, stores, shares, protects and deletes data. The app is operated by the owner of the Oops Engine channel
+(“we”). It is used only by us, for our own channel.</p>
+
+<h2>1. YouTube API Services</h2>
+<p>The app uses <strong>YouTube API Services</strong> (YouTube Data API v3 and YouTube Analytics API). By using the app you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google’s handling of data is described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
+
+<h2>2. What data the app accesses</h2>
+<table>
+<tr><th>Data</th><th>Source / scope</th><th>Purpose</th></tr>
+<tr><td>Channel ID, channel title and handle of the signed-in channel</td><td><code>youtube.readonly</code></td><td>Make sure uploads go only to the Oops Engine channel.</td></tr>
+<tr><td>Status of videos the app uploaded (video ID, privacy status, processing status, made-for-kids flag)</td><td><code>youtube.readonly</code></td><td>Confirm that an upload succeeded and is public.</td></tr>
+<tr><td>Video files and their title, description, tags and settings</td><td><code>youtube.upload</code> (sent to YouTube)</td><td>Publish our own videos.</td></tr>
+<tr><td>Aggregated channel statistics for our videos (e.g. views, engaged views, watch time, average view duration and percentage, likes, comments count, shares, subscribers gained)</td><td><code>yt-analytics.readonly</code></td><td>Learn which creative choices the audience enjoys.</td></tr>
+<tr><td>OAuth tokens issued by Google</td><td>Google sign-in</td><td>Let the app act for the channel without asking for a password.</td></tr>
+</table>
+<p>The app does <strong>not</strong> access personal information about viewers. YouTube Analytics data is aggregated and does not identify individuals.
+The app never asks for, sees or stores a Google password. It does not access comments’ text, other channels, Gmail, Drive or contacts.</p>
+
+<h2>3. How the data is used</h2>
+<p>Only for the purposes listed above: publishing our own videos and understanding our own channel’s performance. The data is not
+used for advertising, is not sold, and is not used to build profiles of any person. The app’s use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>4. Storage and protection</h2>
+<ul>
+<li>Everything is stored only on the channel operator’s own computer. There is no server and no cloud database.</li>
+<li>OAuth tokens and the OAuth client file are stored in the operator’s user profile folder (not in any project, repository, report or shared folder), protected by the operating system’s account permissions. Tokens are never printed to logs or shared.</li>
+<li>Upload records (our video IDs, URLs, status) and statistics are stored in a local SQLite file.</li>
+<li>Raw statistics retrieved from the API are deleted after at most <strong>30 days</strong> unless they are refreshed from the API. Longer-term notes are written as plain-language creative lessons, not as copies of API data.</li>
+</ul>
+
+<h2>5. Sharing</h2>
+<p>We do not share, sell or transfer YouTube data to anyone. Video files and metadata are sent only to YouTube, which is the purpose of the upload.</p>
+
+<h2>6. Deletion and revoking access</h2>
+<ul>
+<li>The operator can delete all locally stored tokens, upload records and statistics at any time with the app’s <code>forget</code> command; this happens immediately.</li>
+<li>Anyone who authorized the app can revoke its access at any time on the Google security settings page:
+<a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>. When the app detects that access was revoked, it deletes the stored token and all statistics automatically; in any case stored API data is deleted within 30 days of revocation or of a deletion request.</li>
+<li>A minimal record of our own uploads (video ID, URL and a fingerprint of the video file) is kept so the same video is never uploaded twice; <code>forget --all</code> deletes it too.</li>
+<li>Videos already published on YouTube are managed in YouTube Studio and are not deleted by this app.</li>
+</ul>
+
+<h2>7. Cookies and tracking</h2>
+<p>The app uses no cookies, analytics trackers or advertising identifiers. This website uses no cookies and no tracking scripts.</p>
+
+<h2>8. Children</h2>
+<p>The app is a private tool used by the channel operator; it is not directed to children and does not collect data from children.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+
+<h2>10. Contact</h2>
+<p><a href="mailto:thangphuongch@gmail.com">thangphuongch@gmail.com</a></p>
+</main>
+<footer class="wrap"><a href="./">Home</a><a href="terms.html">Terms of Service</a><span>© 2026 Oops Engine</span></footer>
+</body>
+</html>
